@@ -35,6 +35,6 @@ Android Developer based in **Córdoba, Argentina** with experience building scal
 
 - **[Chess Clock](https://github.com/olariagamartin/Chess-Clock)** *(10k+ Google Play downloads)* — Custom chess clock app with configurable and user-created game modes, built from scratch in Kotlin with MVVM, ViewModel, LiveData, Navigation Components, View Binding, Room, and Kotlin Coroutines (UI designed in Figma).
 - **[Simple Chat App](https://github.com/olariagamartin/SimpleChatApp)** — Real-time messaging app with phone registration, custom usernames/avatars, and online presence, syncing messages and media via Firebase Storage & Realtime Database alongside local caching with Room.
-- **Recipes App** — Recipe search and bookmarking app built with Jetpack Compose, Retrofit2, and Room.
+- **[WakeAI](https://github.com/olariagamartin/WakeAI)** — Activate ChatGPT with voice commands.
 
 ---
